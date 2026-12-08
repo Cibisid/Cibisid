@@ -1,0 +1,12 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 72" width="1200" height="72" role="img" aria-label="Canary rollout: 1%, 10%, 50%, 100%">
+  <text x="132" y="35" text-anchor="end" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#B4532A">canary</text>
+  <rect x="150" y="28" width="900" height="4" rx="2" fill="#DDD6C8"/>
+  <rect x="150" y="28" height="4" rx="2" width="0" fill="#5B6B3A">
+    <animate attributeName="width" dur="12.0s" repeatCount="indefinite"
+      keyTimes="0;0.06;0.14;0.28;0.36;0.5;0.58;0.72;0.8;0.94;1" values="0;0;108;108;342;342;612;612;900;900;900"/>
+  </rect>
+  <style>@keyframes d0{0%,13.5%{fill:#DDD6C8}14%,94%{fill:#5B6B3A}100%{fill:#DDD6C8}}</style><circle cx="258" cy="30" r="7" fill="#DDD6C8" style="animation:d0 12.0s linear infinite"/><text x="258" y="58" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#6B645A">1%</text><style>@keyframes d1{0%,35.5%{fill:#DDD6C8}36%,94%{fill:#5B6B3A}100%{fill:#DDD6C8}}</style><circle cx="492" cy="30" r="7" fill="#DDD6C8" style="animation:d1 12.0s linear infinite"/><text x="492" y="58" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#6B645A">10%</text><style>@keyframes d2{0%,57.5%{fill:#DDD6C8}58%,94%{fill:#5B6B3A}100%{fill:#DDD6C8}}</style><circle cx="762" cy="30" r="7" fill="#DDD6C8" style="animation:d2 12.0s linear infinite"/><text x="762" y="58" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#6B645A">50%</text><style>@keyframes d3{0%,79.5%{fill:#DDD6C8}80%,94%{fill:#5B6B3A}100%{fill:#DDD6C8}}</style><circle cx="1050" cy="30" r="7" fill="#DDD6C8" style="animation:d3 12.0s linear infinite"/><text x="1050" y="58" text-anchor="middle" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#6B645A">100%</text>
+  <text x="1072" y="35" font-family="ui-monospace,SFMono-Regular,'SF Mono',Menlo,Consolas,'Liberation Mono',monospace" font-size="13" fill="#5B6B3A">promoted
+    <animate attributeName="opacity" dur="12.0s" repeatCount="indefinite" keyTimes="0;.8;.82;.94;1" values="0;0;1;1;0"/>
+  </text>
+</svg>
